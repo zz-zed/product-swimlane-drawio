@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## Unreleased
 
+### Added
+
+- Add built-in prompts for turning product requirements into editable flow diagrams and summarizing how a business process works from rough notes or a typical case.
+
 ### Changed
 
 - Separate CI responsibilities: PRs test Python 3.10 and 3.15, main/manual runs cover 3.10–3.15, and release tags verify the actual extracted package on Python 3.12 instead of repeating the source matrix. Cancel superseded branch/PR checks, bound job runtimes, and update the pinned Actions and discovery runtime.

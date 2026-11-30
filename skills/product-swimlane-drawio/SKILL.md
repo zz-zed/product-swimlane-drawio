@@ -1,6 +1,6 @@
 ---
 name: product-swimlane-drawio
-description: Create, inspect, and incrementally update native, editable Draw.io vertical swimlane process diagrams with a versioned semantic schema, confirmed main path, phases, stable IDs, safe deletion, geometry-preserving patches, structured diagnostics, and visual-quality checks. Use when an agent must turn a natural-language process into a local .drawio file or safely revise a compatible diagram without discarding manual layout changes.
+description: Help product managers turn requirements into editable Draw.io product flow diagrams, or help business teams quickly map how a process works today from a rough account. Build, inspect, and incrementally update native vertical swimlanes with a confirmed main path, stable IDs, geometry-preserving patches, and visual-quality checks.
 ---
 
 # Editable Draw.io Swimlanes
@@ -31,6 +31,15 @@ Use information already supplied by the user; ask only for a missing fact that c
 Use the same tool version for a patch and its subsequent comparison. For read-only review of an older completed patch, read the [cross-version limitation](references/schema.md#compatibility): a producing-version mismatch can cause comparison failure. Explain the evidence without marking it passed, changing the saved version stamp, or automatically rebuilding/patching the files.
 
 ## Start from natural language
+
+Choose the starter by what the user wants to accomplish. On a bare invocation, offer both in the user's language. If the goal or material is already clear, start there. For a specific file edit or check, use the corresponding workflow above.
+
+| Task | Ready-to-use starter | How to work with the user |
+| --- | --- | --- |
+| Product manager creating a product flow diagram | “Turn my feature idea into an editable product flow diagram. Show how it starts, what the user does, how the product responds, and where each decision leads.” | Start with the goal and requirements in whatever form the product manager has them. Build the confirmation card around the intended behavior, including any stated rules, state changes, and exception paths. Flag design decisions that are still open. After confirmation, build and validate the editable `.drawio`. |
+| Business team mapping how work happens today | “Help me work out how this business process runs today. I’ll describe a typical case. Put the steps in order, show who does what, and ask about anything that changes how the case proceeds.” | Start from a rough account. If there is no material yet, invite one typical case in everyday words. As soon as there is enough to trace it, return a short, correctable account from trigger to outcome, naming who acts and where cases take a different path. Ask about the most consequential gap if one remains. For a mapping-only request, this account is the deliverable. If a diagram was requested, use it to confirm the structure and proceed to the build. |
+
+If the user asks only for a prompt, return that prompt. If their account mixes current practice and a planned feature, label which steps belong to each. Carry confirmed business facts into a product diagram when the user asks for that next. Keep proposed automation and unresolved rules out of the current business flow.
 
 Do not ask the user to understand ranks, node types, ports, calls, or returns. Ask only for missing high-impact information in everyday terms:
 

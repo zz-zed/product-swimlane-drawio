@@ -29,7 +29,8 @@
     ],
     "websiteURL": "https://github.com/zz-zed/product-swimlane-drawio",
     "defaultPrompt": [
-      "Create an editable vertical swimlane diagram from this process.",
+      "Turn my feature requirements into an editable product flow diagram, including user actions, system responses, and decisions.",
+      "Help me map how our business process runs today. I’ll describe a typical case so we can trace it from start to finish.",
       "Update this Draw.io swimlane diagram while preserving manual layout."
     ],
     "brandColor": "#5B5BD6"

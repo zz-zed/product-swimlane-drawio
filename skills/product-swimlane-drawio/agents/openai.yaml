@@ -1,4 +1,4 @@
 interface:
   display_name: "Editable Product Swimlanes"
   short_description: "Build editable swimlanes that survive revisions"
-  default_prompt: "Use $product-swimlane-drawio to confirm this product process, create an editable vertical swimlane, and preserve compatible local edits in later revisions."
+  default_prompt: "Show me how to use $product-swimlane-drawio to create a product flow diagram or map how a business process works today."

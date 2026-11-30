@@ -56,13 +56,12 @@ Install the Skill:
 npx skills add zz-zed/product-swimlane-drawio
 ```
 
-Then ask your agent:
+Pick an opening, then paste a requirement or describe a typical case.
 
-```text
-Use product-swimlane-drawio to create an editable vertical swimlane diagram.
-First confirm the lane order, main path, branches, returns, and assumptions.
-Do not generate files until I approve the structure.
-```
+- **Draw a product flow** — “Use $product-swimlane-drawio to turn the requirement below into an editable product flow diagram. Walk me through what the user does, how the system responds, and what happens for each outcome. Once I confirm the flow, create the Draw.io file.”
+- **Understand how a business process works** — “Use $product-swimlane-drawio to help me put this process into words. I'll describe one typical case. Give me a few lines showing how it starts, who does what next, and how it ends so I can fill in anything I missed.”
+
+You can stop with the written summary. If you need a diagram later, ask “Draw the flow we just worked through.”
 
 ## Install
 
