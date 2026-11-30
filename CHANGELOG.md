@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## Unreleased
 
+## [0.9.2] - 2026-11-30
+
 ### Added
 
 - Add built-in prompts for turning product requirements into editable flow diagrams and summarizing how a business process works from rough notes or a typical case.
@@ -20,7 +22,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Compatibility
 
-- Runtime commands, diagram behavior, historical compatibility cases, and the 0.9.1 producing-tool stamp are unchanged.
+- New diagrams and patches record producing-tool version 0.9.2. Use the same tool version to apply a patch and compare its result.
 
 ## [0.9.1] - 2026-10-27
 
@@ -392,7 +394,8 @@ This release is based on the locally verified candidate and is published with th
 - Agent Skills-compatible packaging for Codex, Claude Code, and compatible tools.
 - English and Simplified Chinese README documentation, with English as the default.
 
-[Unreleased]: https://github.com/zz-zed/product-swimlane-drawio/compare/v0.9.1...HEAD
+[Unreleased]: https://github.com/zz-zed/product-swimlane-drawio/compare/v0.9.2...HEAD
+[0.9.2]: https://github.com/zz-zed/product-swimlane-drawio/compare/v0.9.1...v0.9.2
 [0.9.1]: https://github.com/zz-zed/product-swimlane-drawio/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/zz-zed/product-swimlane-drawio/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/zz-zed/product-swimlane-drawio/compare/v0.7.1...v0.8.0
